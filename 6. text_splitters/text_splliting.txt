@@ -1,0 +1,5 @@
+text splitters:
+1. length based
+2. text structure based
+3. document structured based
+4. semantic meaning based
